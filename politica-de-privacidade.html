@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade | Astrelar</title>
+  <meta name="description" content="Termos e Condições de Uso da Astrelar." />
+  <style>
+    :root{
+      --bg:#edf3f8;
+      --bg-line:rgba(21, 45, 84, 0.06);
+      --navy:#152d54;
+      --text:#5f7495;
+      --card:#ffffff;
+      --accent:#f39a12;
+      --border:rgba(21, 45, 84, 0.08);
+      --shadow:0 18px 45px rgba(21, 45, 84, 0.08);
+      --radius-xl:28px;
+      --radius-lg:22px;
+      --container:1180px;
+    }
+
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color:var(--navy);
+      background:
+        linear-gradient(var(--bg-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--bg-line) 1px, transparent 1px),
+        var(--bg);
+      background-size: 38px 38px, 38px 38px, auto;
+      line-height:1.7;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    .container{
+      width:min(calc(100% - 40px), var(--container));
+      margin:0 auto;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter: blur(14px);
+      background:rgba(237,243,248,0.84);
+      border-bottom:1px solid rgba(21,45,84,0.06);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+      min-height:84px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      flex-shrink:0;
+    }
+
+    .brand svg{
+      width:34px;
+      height:34px;
+      display:block;
+    }
+
+    .brand-name{
+      font-size:1.3rem;
+      font-weight:800;
+      letter-spacing:0.06em;
+      color:var(--navy);
+    }
+
+    .menu{
+      display:flex;
+      align-items:center;
+      gap:28px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .menu a{
+      color:var(--navy);
+      font-size:0.98rem;
+      font-weight:600;
+      opacity:0.9;
+      transition:opacity .2s ease, color .2s ease;
+    }
+
+    .menu a:hover{
+      opacity:1;
+      color:var(--accent);
+    }
+
+    .hero{
+      padding:88px 0 32px;
+      text-align:center;
+    }
+
+    .eyebrow{
+      display:inline-block;
+      margin-bottom:18px;
+      color:var(--accent);
+      font-size:0.88rem;
+      font-weight:800;
+      letter-spacing:0.14em;
+      text-transform:uppercase;
+    }
+
+    .hero h1{
+      max-width:980px;
+      margin:0 auto 20px;
+      color:var(--navy);
+      font-size:clamp(2.2rem, 5vw, 4rem);
+      line-height:1.06;
+      letter-spacing:-0.04em;
+      font-weight:800;
+    }
+
+    .hero p{
+      max-width:820px;
+      margin:0 auto;
+      font-size:1.12rem;
+      color:var(--text);
+    }
+
+    .terms-wrapper{
+      padding:32px 0 96px;
+    }
+
+    .terms-card{
+      background:rgba(255,255,255,0.8);
+      border:1px solid var(--border);
+      border-radius:var(--radius-xl);
+      box-shadow:var(--shadow);
+      padding:36px;
+    }
+
+    .terms-meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px 20px;
+      margin-bottom:26px;
+      padding-bottom:20px;
+      border-bottom:1px solid rgba(21,45,84,0.08);
+      color:var(--text);
+      font-size:0.98rem;
+    }
+
+    .terms-meta strong{
+      color:var(--navy);
+    }
+
+    .terms-content{
+      display:grid;
+      gap:18px;
+    }
+
+    .terms-section{
+      background:var(--card);
+      border:1px solid rgba(21,45,84,0.06);
+      border-radius:var(--radius-lg);
+      padding:26px 24px;
+    }
+
+    .terms-section h2{
+      color:var(--navy);
+      font-size:1.28rem;
+      line-height:1.2;
+      margin-bottom:14px;
+      letter-spacing:-0.02em;
+    }
+
+    .terms-section p + p,
+    .terms-section p + ul,
+    .terms-section ul + p,
+    .terms-section ul + ul{
+      margin-top:12px;
+    }
+
+    .terms-section p{
+      color:var(--text);
+      font-size:1rem;
+    }
+
+    .terms-section ul{
+      list-style:none;
+      display:grid;
+      gap:10px;
+      padding-left:0;
+    }
+
+    .terms-section li{
+      position:relative;
+      padding-left:18px;
+      color:var(--text);
+    }
+
+    .terms-section li::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:11px;
+      width:7px;
+      height:7px;
+      border-radius:999px;
+      background:var(--accent);
+    }
+
+    .terms-section strong{
+      color:var(--navy);
+      font-weight:700;
+    }
+
+    .legal-note{
+      margin-top:18px;
+      font-size:0.95rem;
+      color:var(--text);
+    }
+
+    .site-footer{
+      background:#0f203f;
+      color:rgba(255,255,255,0.82);
+      padding:56px 0 30px;
+    }
+
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1.1fr 0.8fr 1fr;
+      gap:28px;
+      align-items:start;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin-bottom:14px;
+      color:#fff;
+    }
+
+    .footer-brand svg{
+      width:30px;
+      height:30px;
+      display:block;
+    }
+
+    .footer-brand span{
+      font-size:1.1rem;
+      font-weight:800;
+      letter-spacing:0.08em;
+    }
+
+    .footer-text{
+      color:rgba(255,255,255,0.72);
+      font-size:0.96rem;
+      max-width:460px;
+    }
+
+    .footer-title{
+      color:#fff;
+      font-size:1rem;
+      font-weight:800;
+      margin-bottom:12px;
+    }
+
+    .footer-links{
+      list-style:none;
+      display:grid;
+      gap:10px;
+    }
+
+    .footer-links a{
+      color:rgba(255,255,255,0.76);
+      transition:color .2s ease;
+    }
+
+    .footer-links a:hover{
+      color:#fff;
+    }
+
+    .footer-legal{
+      margin-top:26px;
+      padding-top:22px;
+      border-top:1px solid rgba(255,255,255,0.1);
+      color:rgba(255,255,255,0.62);
+      font-size:0.92rem;
+    }
+
+    .footer-legal p + p{
+      margin-top:10px;
+    }
+
+    @media (max-width: 980px){
+      .menu{
+        gap:18px;
+      }
+
+      .footer-grid{
+        grid-template-columns:1fr;
+      }
+    }
+
+    @media (max-width: 720px){
+      .nav{
+        min-height:auto;
+        padding:18px 0;
+        align-items:flex-start;
+        flex-direction:column;
+      }
+
+      .menu{
+        width:100%;
+        justify-content:flex-start;
+        gap:14px 18px;
+      }
+
+      .hero-paginas {
+        padding:68px 0 22px;
+      }
+
+      .hero-paginas p{
+        font-size:1rem;
+      }
+
+      .terms-card{
+        padding:18px;
+        border-radius:22px;
+      }
+
+      .terms-section{
+        padding:20px 18px;
+      }
+    }
+  </style>
+<link rel="stylesheet" href="css/styles.css">
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-THGGS6KN');</script>
+	<!-- End Google Tag Manager -->
+
+</head>
+<body>
+
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THGGS6KN"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+  <header class="header" id="topo">
+    <div class="container nav-wrap">
+      <a class="brand" href="/" aria-label="Astrelar">
+        <img src="images/logotipo.png" alt="Logotipo Astrelar">
+      </a>
+
+  </header>
+
+  <main>
+    <section class="hero-paginas">
+      <div class="container">
+        <span class="eyebrow">Política de Privacidade</span>
+        <h1>Como coletamos, utilizamos e protegemos seus dados.</h1>
+        <p>
+          Esta política explica de forma clara como seus dados são tratados ao utilizar a Astrelar.
+        </p>
+      </div>
+    </section>
+
+    <section class="terms-wrapper">
+      <div class="container">
+        <div class="terms-card">
+          <div class="terms-meta">
+            <span><strong>Documento:</strong> Política de Privacidade</span>
+            <span><strong>Última atualização:</strong> Março de 2026</span>
+          </div>
+
+
+<div class="terms-content">
+
+<section class="terms-section">
+<h2>1. Introdução</h2>
+<p>
+Esta Política de Privacidade descreve como a Astrelar coleta, utiliza, armazena e protege os dados pessoais dos usuários que acessam o site e utilizam seus conteúdos digitais.
+</p>
+<p>
+Ao utilizar o site, você declara estar ciente e de acordo com esta política.
+</p>
+</section>
+
+<section class="terms-section">
+<h2>2. Dados Coletados</h2>
+
+<p><strong>Dados fornecidos pelo usuário:</strong></p>
+<ul>
+<li>Nome</li>
+<li>E-mail</li>
+<li>Data de nascimento</li>
+<li>Informações inseridas voluntariamente</li>
+</ul>
+
+<p><strong>Dados coletados automaticamente:</strong></p>
+<ul>
+<li>Endereço IP</li>
+<li>Tipo de navegador e dispositivo</li>
+<li>Páginas visitadas</li>
+<li>Tempo de navegação</li>
+<li>Cookies</li>
+</ul>
+
+</section>
+
+<section class="terms-section">
+<h2>3. Finalidade do Uso</h2>
+<p>Os dados são utilizados para:</p>
+<ul>
+<li>Entrega de conteúdos digitais</li>
+<li>Processamento de pagamentos</li>
+<li>Comunicação com o usuário</li>
+<li>Melhoria da experiência</li>
+<li>Segurança e prevenção de fraudes</li>
+</ul>
+</section>
+
+<section class="terms-section">
+<h2>4. Base Legal</h2>
+<p>
+O tratamento de dados pode ocorrer com base em:
+</p>
+<ul>
+<li>Execução de contrato</li>
+<li>Consentimento do usuário</li>
+<li>Legítimo interesse</li>
+<li>Cumprimento de obrigações legais</li>
+</ul>
+</section>
+
+<section class="terms-section">
+<h2>5. Compartilhamento de Dados</h2>
+<p>
+Seus dados podem ser compartilhados com parceiros necessários para funcionamento do serviço:
+</p>
+<ul>
+<li>Plataformas de pagamento</li>
+<li>Serviços de hospedagem</li>
+<li>Ferramentas de e-mail</li>
+<li>Ferramentas de análise</li>
+</ul>
+
+<p>
+A Astrelar não comercializa dados pessoais.
+</p>
+</section>
+
+<section class="terms-section">
+<h2>6. Direitos do Usuário</h2>
+<ul>
+<li>Acessar seus dados</li>
+<li>Corrigir informações</li>
+<li>Solicitar exclusão</li>
+<li>Revogar consentimento</li>
+<li>Solicitar portabilidade</li>
+</ul>
+
+<p>
+Solicitações podem ser feitas via e-mail.
+</p>
+</section>
+
+<section class="terms-section">
+<h2>7. Armazenamento</h2>
+<p>
+Os dados são armazenados apenas pelo tempo necessário para cumprir as finalidades desta política.
+</p>
+</section>
+
+<section class="terms-section">
+<h2>8. Segurança</h2>
+<p>
+Adotamos medidas técnicas e organizacionais para proteger os dados contra acessos não autorizados.
+</p>
+</section>
+
+<section class="terms-section">
+<h2>9. Cookies</h2>
+<p>
+Utilizamos cookies para melhorar a experiência e analisar o uso do site.
+</p>
+<p>
+O usuário pode gerenciar cookies no navegador.
+</p>
+</section>
+
+<section class="terms-section">
+<h2>10. Alterações</h2>
+<p>
+Esta política pode ser atualizada a qualquer momento.
+</p>
+</section>
+
+<section class="terms-section">
+<h2>11. Contato</h2>
+<p>
+Em caso de dúvidas sobre estes Termos, entre em contato pelos canais oficiais informados no rodapé do site.
+</p>
+</section>
+
+</div>
+		  
+		  
+		  
+		  
+		  
+		  
+		  
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top footer-top-single">
+      <div class="footer-col footer-col-main">
+        <div class="social-block">
+          <h4>Siga nas redes</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/astrelarbr" aria-label="Instagram" class="social-link" title="Instagram">
+              <span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></span>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/astrelarbr" aria-label="Facebook" class="social-link" title="Facebook">
+              <span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M14 8h3V4h-3c-3.3 0-5 1.7-5 5v3H6v4h3v4h4v-4h3.1l.9-4H13V9c0-.7.3-1 1-1z"/></svg></span>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-legal">
+      <p><strong>Aviso Legal:</strong> 
+Os conteúdos disponibilizados pela Astrelar possuem caráter informativo, interpretativo, educativo e de entretenimento, baseados em astrologia, numerologia e outras abordagens de autoconhecimento.
+<br/>
+Essas práticas são tradições interpretativas e não substituem aconselhamento profissional de qualquer natureza, incluindo médico, psicológico, jurídico ou financeiro.
+<br/>
+Os resultados e interpretações são simbólicos e podem variar de pessoa para pessoa. Não garantimos resultados específicos a partir das informações apresentadas.
+<br/>
+Ao utilizar a Astrelar, você reconhece que é responsável por suas próprias decisões e pela forma como interpreta e aplica qualquer conteúdo disponibilizado.
+<br/>
+Em caso de dúvidas ou situações que exijam orientação especializada, recomendamos buscar um profissional qualificado.	  
+	  </p>
+    </div>
+
+    <div class="container footer-bottom footer-bottom-centered">
+      <div class="footer-bottom-links">
+        <a href="https://www.astrelar.com/termos-de-uso.html">Termos de Uso</a>
+        <a href="https://www.astrelar.com/politica-de-privacidade.html">Política de Privacidade</a>
+      </div>
+      <p>© 2026 Astrelar.com. Todos os direitos reservados.</p>
+
+    </div>
+  </footer>
+</body>
+</html>

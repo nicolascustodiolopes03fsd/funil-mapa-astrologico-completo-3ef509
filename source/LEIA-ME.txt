@@ -1,0 +1,11 @@
+VERSÃO EDITÁVEL DO FUNIL (Fase B)
+
+Montado a partir da copy e do fluxo de cada etapa (template limpo).
+
+- index.html ..... o funil inteiro num arquivo editável (uma <section> por
+                   etapa; o <script> avança uma etapa por vez).
+- O botão de compra aponta para SEU_CHECKOUT_AQUI — troque pelo seu checkout.
+- O <video src="assets/vsl.mp4"> usa a VSL empacotada na raiz do clone.
+
+É a base para você editar e rodar como sua. A captura pixel-a-pixel do
+original está nos etapa-NN.html na raiz do pacote.

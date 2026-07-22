@@ -1,0 +1,242 @@
+/**
+ * ASTRELAR — quiz-intake.css
+ * Estilos das sub-etapas de entrada: Signo, Dia, Década, Ano, Nome
+ * Não altera nada do quiz.css existente.
+ */
+
+/* ── Títulos das sub-etapas ── */
+.intake-titulo {
+    /* font-family: 'Cinzel', serif; */
+    font-size: 25px;
+    font-weight: 700;
+    color: #fe9e05;
+    text-align: center;
+    margin-bottom: 1.4rem;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+/* ── Grid de signos (4x3) ── */
+.intake-signos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+  margin-bottom: 1.2rem;
+}
+
+.intake-signo-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 8px 1px;
+  background: #eef1f8;
+  border: 1px solid #d0d8ec;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+  font-family: 'Lato', sans-serif;
+  width: 100%;
+}
+.intake-signo-btn:hover {
+  background: #dde3f2;
+  border-color: #223358;
+}
+.intake-signo-btn .signo-simbolo {
+  font-size: 26px;
+  line-height: 1;
+}
+.intake-signo-btn .signo-nome {
+  font-size: 13px;
+  font-weight: 700;
+  color: #223358;
+  text-align: center;
+  letter-spacing: .02em;
+}
+
+/* ── Grid de dias (2 colunas com cabeçalho de mês) ── */
+.intake-dias-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 1.2rem;
+}
+.intake-mes-col {}
+.intake-mes-header {
+  background: #1C2B4A;
+  color: #fff;
+  /*font-family: 'Cinzel', serif;*/
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  padding: 7px 6px;
+  border-radius: 8px 8px 0 0;
+  letter-spacing: .04em;
+}
+.intake-dias-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  padding: 8px 6px;
+  background: #f7f8fc;
+  border: 1px solid #dde3f0;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+}
+.intake-dia-btn {
+  padding: 7px 2px;
+  background: #fff;
+  border: 1.5px solid #dde3f0;
+  border-radius: 7px;
+  font-family: 'Lato', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1C2B4A;
+  cursor: pointer;
+  text-align: center;
+  transition: background .15s, border-color .15s;
+}
+.intake-dia-btn:hover {
+  background: #1C2B4A;
+  color: #fff;
+  border-color: #1C2B4A;
+}
+
+/* ── Grid de décadas e anos (linha de botões) ── */
+.intake-grid-linha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  justify-content: center;
+  margin-bottom: 1.4rem;
+}
+.intake-ano-btn {
+  padding: 10px 16px;
+  background: #fff;
+  border: 2px solid #dde3f0;
+  border-radius: 10px;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1C2B4A;
+  cursor: pointer;
+  transition: background .15s, border-color .15s, color .15s;
+  min-width: 70px;
+  text-align: center;
+}
+.intake-ano-btn:hover {
+  background: #1C2B4A;
+  color: #fff;
+  border-color: #1C2B4A;
+}
+
+/* ── Campo de nome ── */
+.intake-nome-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 1.2rem;
+}
+.intake-nome-input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 2px solid #dde3f0;
+  border-radius: 10px;
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  color: #1C2B4A;
+  outline: none;
+  transition: border-color .18s;
+  box-sizing: border-box;
+}
+.intake-nome-input:focus {
+  border-color: #1C2B4A;
+}
+.intake-nome-input::placeholder {
+  color: #aab2c8;
+  font-weight: 400;
+}
+
+/* ── Botão Continuar (nome) ── */
+.intake-continuar-btn {
+  width: 100%;
+  padding: 15px;
+  background: #27AE60;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: .04em;
+  transition: background .18s;
+}
+.intake-continuar-btn:hover {
+  background: #1e9150;
+}
+
+/* ── Botão Volver ── */
+.intake-volver-wrap {
+  text-align: center;
+  margin-top: .6rem;
+}
+.intake-volver-btn {
+  background: none;
+  border: 1.5px solid #ccd2e0;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-family: 'Lato', sans-serif;
+  font-size: 13px;
+  color: #6b7a99;
+  cursor: pointer;
+  transition: border-color .15s, color .15s;
+}
+.intake-volver-btn:hover {
+  border-color: #1C2B4A;
+  color: #1C2B4A;
+}
+
+/* ── Erro de validação ── */
+.intake-erro {
+  background: #fff3cd;
+  border: 1px solid #f5a623;
+  color: #7a4f00;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: .8rem;
+  display: none;
+}
+.intake-erro.visible {
+  display: block;
+}
+
+/* ── Nota de rodapé (social proof) ── */
+.intake-nota {
+  text-align: center;
+  font-size: 12px;
+  color: #8a93aa;
+  margin-top: .5rem;
+}
+
+/* ── Responsivo mobile ── */
+@media (max-width: 420px) {
+  .intake-signos-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .intake-signo-btn .signo-simbolo { font-size: 25px; }
+  .intake-signo-btn .signo-nome    { font-size: 13px; }
+
+  .intake-dias-wrap {
+    grid-template-columns: 1fr;
+  }
+  .intake-ano-btn {
+    font-size: 13px;
+    padding: 9px 12px;
+    min-width: 60px;
+  }
+}

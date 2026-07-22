@@ -1,0 +1,20 @@
+CLONE FUNCIONAL DO FUNIL
+
+Este é o funil clonado com a lógica INTACTA - os passos avançam de verdade.
+
+- index.html + js/ + css/ + img/ ... o funil espelhado (a SPA original com
+                       seus scripts). SIRVA esta pasta num servidor HTTP
+                       (Vercel, Netlify, `npx serve`, etc.). Abrir o
+                       index.html por file:// NÃO boota a SPA.
+- source/index.html .. versão LIMPA e EDITÁVEL (mesma copy e fluxo, código
+                       próprio) para editar do zero, se preferir.
+- _vsl/vsl.mp4 ....... a VSL baixada, como referência (o player do funil
+                       espelhado carrega o vídeo online por conta própria).
+
+O QUE NÃO VEM (por definição, não é buraco do clone):
+- O checkout é a conta do concorrente - pluge o SEU no lugar.
+- CDNs externos (fontes, bootstrap, player de vídeo) carregam online.
+- Se algum passo chamar a API do servidor do concorrente, esse passo não
+  clona; a maioria desses quizzes é 100% client-side até o checkout.
+- Pixels/tracking continuam apontando para as contas do concorrente; troque
+  ou remova antes de rodar como sua.

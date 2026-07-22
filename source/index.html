@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapa Astrológico Completo — funil editável</title>
+  <style>
+    :root { --brand: #2563eb; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    .etapa { max-width: 560px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+    h2 { font-size: 1.5rem; margin: 0 0 16px; }
+    p { font-size: 1.05rem; line-height: 1.5; color: #334155; }
+    video { width: 100%; border-radius: 12px; background: #000; margin: 16px 0; }
+    .cta { display: block; width: 100%; margin: 10px 0 0; padding: 16px; font-size: 1.05rem;
+           font-weight: 600; border: 0; border-radius: 12px; background: var(--brand); color: #fff;
+           text-decoration: none; cursor: pointer; }
+    .cta:hover { filter: brightness(1.05); }
+  </style>
+</head>
+<body>
+    <section class="etapa" data-step="0">
+      <h2>Seu Signo pode estar bloqueando seu Dinheiro, afetando seu Amor e fazendo sua vida repetir ciclos negativos que afetam sua Sorte e sua Felicidade.</h2>
+      <p>⏱️ Em 90 segundos você vai descobrir:</p>
+      <p>Signo Lunar e Ascendente: emoções ocultas e como o mundo te vê</p>
+      <p>Bloqueios do seu Signo: dinheiro, amor, sorte e felicidade</p>
+      <p>Números da Sorte: de acordo com a energia do seu Signo</p>
+      <p>↓ Escolha seu Signo abaixo ↓</p>
+      <p>🔒 Mais de 3.847 pessoas já fizeram essa análise 100% gratuita</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <button class="cta" onclick="go(1)">♈ Áries</button>
+      <button class="cta" onclick="go(1)">♉ Touro</button>
+      <button class="cta" onclick="go(1)">♊ Gêmeos</button>
+      <button class="cta" onclick="go(1)">♋ Câncer</button>
+      <button class="cta" onclick="go(1)">♌ Leão</button>
+      <button class="cta" onclick="go(1)">♍ Virgem</button>
+      <button class="cta" onclick="go(1)">♎ Libra</button>
+      <button class="cta" onclick="go(1)">♏ Escorpião</button>
+      <button class="cta" onclick="go(1)">♐ Sagitário</button>
+      <button class="cta" onclick="go(1)">♑ Capricórnio</button>
+      <button class="cta" onclick="go(1)">♒ Aquário</button>
+      <button class="cta" onclick="go(1)">♓ Peixes</button>
+    </section>
+    <section class="etapa" data-step="1" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Qual é o seu dia de nascimento?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(2)">21</button>
+      <button class="cta" onclick="go(2)">22</button>
+      <button class="cta" onclick="go(2)">23</button>
+      <button class="cta" onclick="go(2)">24</button>
+      <button class="cta" onclick="go(2)">25</button>
+      <button class="cta" onclick="go(2)">26</button>
+      <button class="cta" onclick="go(2)">27</button>
+      <button class="cta" onclick="go(2)">28</button>
+      <button class="cta" onclick="go(2)">29</button>
+      <button class="cta" onclick="go(2)">30</button>
+      <button class="cta" onclick="go(2)">31</button>
+      <button class="cta" onclick="go(2)">01</button>
+    </section>
+    <section class="etapa" data-step="2" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Em qual década você nasceu?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(3)">1910</button>
+      <button class="cta" onclick="go(3)">1920</button>
+      <button class="cta" onclick="go(3)">1930</button>
+      <button class="cta" onclick="go(3)">1940</button>
+      <button class="cta" onclick="go(3)">1950</button>
+      <button class="cta" onclick="go(3)">1960</button>
+      <button class="cta" onclick="go(3)">1970</button>
+      <button class="cta" onclick="go(3)">1980</button>
+      <button class="cta" onclick="go(3)">1990</button>
+      <button class="cta" onclick="go(3)">2000</button>
+      <button class="cta" onclick="go(3)">2010</button>
+      <button class="cta" onclick="go(3)">2020</button>
+    </section>
+    <section class="etapa" data-step="3" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Em qual ano você nasceu?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(4)">1910</button>
+      <button class="cta" onclick="go(4)">1911</button>
+      <button class="cta" onclick="go(4)">1912</button>
+      <button class="cta" onclick="go(4)">1913</button>
+      <button class="cta" onclick="go(4)">1914</button>
+      <button class="cta" onclick="go(4)">1915</button>
+      <button class="cta" onclick="go(4)">1916</button>
+      <button class="cta" onclick="go(4)">1917</button>
+      <button class="cta" onclick="go(4)">1918</button>
+      <button class="cta" onclick="go(4)">1919</button>
+      <button class="cta" onclick="go(4)">← Voltar</button>
+      <button class="cta" onclick="go(4)">Regras rápidas do sorteio</button>
+    </section>
+    <section class="etapa" data-step="4" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Qual é o seu primeiro nome?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(5)">Clique para continuar</button>
+      <button class="cta" onclick="go(5)">← Voltar</button>
+      <button class="cta" onclick="go(5)">Regras rápidas do sorteio</button>
+      <a class="cta" href="SEU_CHECKOUT_AQUI">QUERO MEU MAPA ASTRAL »</a>
+      <button class="cta" onclick="go(5)">Política de Privacidade</button>
+      <button class="cta" onclick="go(5)">Termos de Uso</button>
+      <button class="cta" onclick="go(5)">✕</button>
+      <button class="cta" onclick="go(5)">ENTENDI</button>
+    </section>
+    <section class="etapa" data-step="5" hidden>
+      <h2>Seu Signo pode estar bloqueando seu Dinheiro, afetando seu Amor e fazendo sua vida repetir ciclos negativos que afetam sua Sorte e sua Felicidade.</h2>
+      <p>⏱️ Em 90 segundos você vai descobrir:</p>
+      <p>Signo Lunar e Ascendente: emoções ocultas e como o mundo te vê</p>
+      <p>Bloqueios do seu Signo: dinheiro, amor, sorte e felicidade</p>
+      <p>Números da Sorte: de acordo com a energia do seu Signo</p>
+      <p>↓ Escolha seu Signo abaixo ↓</p>
+      <p>🔒 Mais de 3.847 pessoas já fizeram essa análise 100% gratuita</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <button class="cta" onclick="go(6)">♈ Áries</button>
+      <button class="cta" onclick="go(6)">♉ Touro</button>
+      <button class="cta" onclick="go(6)">♊ Gêmeos</button>
+      <button class="cta" onclick="go(6)">♋ Câncer</button>
+      <button class="cta" onclick="go(6)">♌ Leão</button>
+      <button class="cta" onclick="go(6)">♍ Virgem</button>
+      <button class="cta" onclick="go(6)">♎ Libra</button>
+      <button class="cta" onclick="go(6)">♏ Escorpião</button>
+      <button class="cta" onclick="go(6)">♐ Sagitário</button>
+      <button class="cta" onclick="go(6)">♑ Capricórnio</button>
+      <button class="cta" onclick="go(6)">♒ Aquário</button>
+      <button class="cta" onclick="go(6)">♓ Peixes</button>
+    </section>
+    <section class="etapa" data-step="6" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Qual é o seu dia de nascimento?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(7)">21</button>
+      <button class="cta" onclick="go(7)">22</button>
+      <button class="cta" onclick="go(7)">23</button>
+      <button class="cta" onclick="go(7)">24</button>
+      <button class="cta" onclick="go(7)">25</button>
+      <button class="cta" onclick="go(7)">26</button>
+      <button class="cta" onclick="go(7)">27</button>
+      <button class="cta" onclick="go(7)">28</button>
+      <button class="cta" onclick="go(7)">29</button>
+      <button class="cta" onclick="go(7)">30</button>
+      <button class="cta" onclick="go(7)">31</button>
+      <button class="cta" onclick="go(7)">01</button>
+    </section>
+    <section class="etapa" data-step="7" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Em qual década você nasceu?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(8)">1910</button>
+      <button class="cta" onclick="go(8)">1920</button>
+      <button class="cta" onclick="go(8)">1930</button>
+      <button class="cta" onclick="go(8)">1940</button>
+      <button class="cta" onclick="go(8)">1950</button>
+      <button class="cta" onclick="go(8)">1960</button>
+      <button class="cta" onclick="go(8)">1970</button>
+      <button class="cta" onclick="go(8)">1980</button>
+      <button class="cta" onclick="go(8)">1990</button>
+      <button class="cta" onclick="go(8)">2000</button>
+      <button class="cta" onclick="go(8)">2010</button>
+      <button class="cta" onclick="go(8)">2020</button>
+    </section>
+    <section class="etapa" data-step="8" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Em qual ano você nasceu?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(9)">1910</button>
+      <button class="cta" onclick="go(9)">1911</button>
+      <button class="cta" onclick="go(9)">1912</button>
+      <button class="cta" onclick="go(9)">1913</button>
+      <button class="cta" onclick="go(9)">1914</button>
+      <button class="cta" onclick="go(9)">1915</button>
+      <button class="cta" onclick="go(9)">1916</button>
+      <button class="cta" onclick="go(9)">1917</button>
+      <button class="cta" onclick="go(9)">1918</button>
+      <button class="cta" onclick="go(9)">1919</button>
+      <button class="cta" onclick="go(9)">← Voltar</button>
+      <button class="cta" onclick="go(9)">Regras rápidas do sorteio</button>
+    </section>
+    <section class="etapa" data-step="9" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Qual é o seu primeiro nome?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(10)">Clique para continuar</button>
+      <button class="cta" onclick="go(10)">← Voltar</button>
+      <button class="cta" onclick="go(10)">Regras rápidas do sorteio</button>
+      <a class="cta" href="SEU_CHECKOUT_AQUI">QUERO MEU MAPA ASTRAL »</a>
+      <button class="cta" onclick="go(10)">Política de Privacidade</button>
+      <button class="cta" onclick="go(10)">Termos de Uso</button>
+      <button class="cta" onclick="go(10)">✕</button>
+      <button class="cta" onclick="go(10)">ENTENDI</button>
+    </section>
+    <section class="etapa" data-step="10" hidden>
+      <h2>Seu Signo pode estar bloqueando seu Dinheiro, afetando seu Amor e fazendo sua vida repetir ciclos negativos que afetam sua Sorte e sua Felicidade.</h2>
+      <p>⏱️ Em 90 segundos você vai descobrir:</p>
+      <p>Signo Lunar e Ascendente: emoções ocultas e como o mundo te vê</p>
+      <p>Bloqueios do seu Signo: dinheiro, amor, sorte e felicidade</p>
+      <p>Números da Sorte: de acordo com a energia do seu Signo</p>
+      <p>↓ Escolha seu Signo abaixo ↓</p>
+      <p>🔒 Mais de 3.847 pessoas já fizeram essa análise 100% gratuita</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <button class="cta" onclick="go(11)">♈ Áries</button>
+      <button class="cta" onclick="go(11)">♉ Touro</button>
+      <button class="cta" onclick="go(11)">♊ Gêmeos</button>
+      <button class="cta" onclick="go(11)">♋ Câncer</button>
+      <button class="cta" onclick="go(11)">♌ Leão</button>
+      <button class="cta" onclick="go(11)">♍ Virgem</button>
+      <button class="cta" onclick="go(11)">♎ Libra</button>
+      <button class="cta" onclick="go(11)">♏ Escorpião</button>
+      <button class="cta" onclick="go(11)">♐ Sagitário</button>
+      <button class="cta" onclick="go(11)">♑ Capricórnio</button>
+      <button class="cta" onclick="go(11)">♒ Aquário</button>
+      <button class="cta" onclick="go(11)">♓ Peixes</button>
+    </section>
+    <section class="etapa" data-step="11" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Qual é o seu dia de nascimento?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(12)">21</button>
+      <button class="cta" onclick="go(12)">22</button>
+      <button class="cta" onclick="go(12)">23</button>
+      <button class="cta" onclick="go(12)">24</button>
+      <button class="cta" onclick="go(12)">25</button>
+      <button class="cta" onclick="go(12)">26</button>
+      <button class="cta" onclick="go(12)">27</button>
+      <button class="cta" onclick="go(12)">28</button>
+      <button class="cta" onclick="go(12)">29</button>
+      <button class="cta" onclick="go(12)">30</button>
+      <button class="cta" onclick="go(12)">31</button>
+      <button class="cta" onclick="go(12)">01</button>
+    </section>
+    <section class="etapa" data-step="12" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Em qual década você nasceu?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(13)">1910</button>
+      <button class="cta" onclick="go(13)">1920</button>
+      <button class="cta" onclick="go(13)">1930</button>
+      <button class="cta" onclick="go(13)">1940</button>
+      <button class="cta" onclick="go(13)">1950</button>
+      <button class="cta" onclick="go(13)">1960</button>
+      <button class="cta" onclick="go(13)">1970</button>
+      <button class="cta" onclick="go(13)">1980</button>
+      <button class="cta" onclick="go(13)">1990</button>
+      <button class="cta" onclick="go(13)">2000</button>
+      <button class="cta" onclick="go(13)">2010</button>
+      <button class="cta" onclick="go(13)">2020</button>
+    </section>
+    <section class="etapa" data-step="13" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Em qual ano você nasceu?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(14)">1910</button>
+      <button class="cta" onclick="go(14)">1911</button>
+      <button class="cta" onclick="go(14)">1912</button>
+      <button class="cta" onclick="go(14)">1913</button>
+      <button class="cta" onclick="go(14)">1914</button>
+      <button class="cta" onclick="go(14)">1915</button>
+      <button class="cta" onclick="go(14)">1916</button>
+      <button class="cta" onclick="go(14)">1917</button>
+      <button class="cta" onclick="go(14)">1918</button>
+      <button class="cta" onclick="go(14)">1919</button>
+      <button class="cta" onclick="go(14)">← Voltar</button>
+      <button class="cta" onclick="go(14)">Regras rápidas do sorteio</button>
+    </section>
+    <section class="etapa" data-step="14" hidden>
+      <h2>Consultando os astros...</h2>
+      <p>Qual é o seu primeiro nome?</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <p>Existem portas abertas agora mesmo na sua vida para o dinheiro, o amor e a felicidade. E existem outras que estão se fechando sem você notar. Seu Mapa Astral mostra exatamente quais são e quanto tempo você tem antes que se fechem para sempre.</p>
+      <p>Chega de mais ciclos. Chega de mais repetição. Passos concretos baseados no seu Mapa Astral para você começar a construir a vida que merece a partir de hoje.</p>
+      <p>No total, você receberá mais de 70 páginas com uma análise detalhada e personalizada da influência de cada um dos 10 astros que regem sua vida.</p>
+      <p>Nesta leitura especial, vou revelar se você tem dívidas kármicas e o que precisa fazer para liberar esse karma da sua vida atual. Você vai finalmente entender como as vidas passadas continuam influenciando a sua vida. E assim, vai poder parar de repetir os mesmos erros que carrega há tempos.</p>
+      <p>Você já se perguntou por que algumas relações fluem tão naturalmente enquanto outras enfrentam desafios constantes? Descubra com quais signos você tem harmonia real e quais são os padrões ocultos que influenciam sua forma de atrair e se conectar com diferentes pessoas.</p>
+      <button class="cta" onclick="go(15)">Clique para continuar</button>
+      <button class="cta" onclick="go(15)">← Voltar</button>
+      <button class="cta" onclick="go(15)">Regras rápidas do sorteio</button>
+      <a class="cta" href="SEU_CHECKOUT_AQUI">QUERO MEU MAPA ASTRAL »</a>
+      <button class="cta" onclick="go(15)">Política de Privacidade</button>
+      <button class="cta" onclick="go(15)">Termos de Uso</button>
+      <button class="cta" onclick="go(15)">✕</button>
+      <button class="cta" onclick="go(15)">ENTENDI</button>
+    </section>
+    <section class="etapa" data-step="15" hidden>
+      <h2>Seu Signo pode estar bloqueando seu Dinheiro, afetando seu Amor e fazendo sua vida repetir ciclos negativos que afetam sua Sorte e sua Felicidade.</h2>
+      <p>⏱️ Em 90 segundos você vai descobrir:</p>
+      <p>Signo Lunar e Ascendente: emoções ocultas e como o mundo te vê</p>
+      <p>Bloqueios do seu Signo: dinheiro, amor, sorte e felicidade</p>
+      <p>Números da Sorte: de acordo com a energia do seu Signo</p>
+      <p>↓ Escolha seu Signo abaixo ↓</p>
+      <p>🔒 Mais de 3.847 pessoas já fizeram essa análise 100% gratuita</p>
+      <p>Encontramos algo importante no seu Mapa Astral. Você precisa ver isso.</p>
+      <p>Mais de 70 páginas revelando os padrões ocultos que estão destruindo silenciosamente seu dinheiro, seu amor e sua felicidade sem que você perceba.</p>
+      <p>A maioria só conhece o Signo Solar, e isso explica por que continua presa nos mesmos ciclos. Seu Mapa Astral revela também sua Lua, que controla suas emoções, o amor e o dinheiro em silêncio, e seu Ascendente, que define como o mundo te percebe e qual energia você projeta sem perceber.</p>
+      <p>Descubra por que o dinheiro chega e desaparece antes de ficar. Existe um padrão planetário ativo no seu Mapa Astral que está bloqueando sua prosperidade agora mesmo e que vai continuar bloqueando até você corrigi-lo.</p>
+      <p>Por que você sempre termina com as mesmas pessoas? Por que o amor chega mas não fica? Seu Mapa Astral mostra o padrão exato que sabota suas relações e como rompê-lo de uma vez por todas.</p>
+      <p>Você está gastando energia no caminho errado. Seu Mapa Astral revela onde estão seus verdadeiros talentos e por que tudo parece mais difícil do que deveria ser.</p>
+      <button class="cta" onclick="go(16)">♈ Áries</button>
+      <button class="cta" onclick="go(16)">♉ Touro</button>
+      <button class="cta" onclick="go(16)">♊ Gêmeos</button>
+      <button class="cta" onclick="go(16)">♋ Câncer</button>
+      <button class="cta" onclick="go(16)">♌ Leão</button>
+      <button class="cta" onclick="go(16)">♍ Virgem</button>
+      <button class="cta" onclick="go(16)">♎ Libra</button>
+      <button class="cta" onclick="go(16)">♏ Escorpião</button>
+      <button class="cta" onclick="go(16)">♐ Sagitário</button>
+      <button class="cta" onclick="go(16)">♑ Capricórnio</button>
+      <button class="cta" onclick="go(16)">♒ Aquário</button>
+      <button class="cta" onclick="go(16)">♓ Peixes</button>
+    </section>
+  <script>
+    function go(step) {
+      document.querySelectorAll('.etapa').forEach((s) => {
+        s.hidden = Number(s.dataset.step) !== step;
+      });
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>
